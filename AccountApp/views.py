@@ -62,3 +62,4 @@ class DeleteAppointement(DeleteView):
     template_name ='accounts/confirm_rdv.html'
     def get_success_url(self):
         return reverse('listeRendezVousByPatient', args=[self.object.patient_id])
+            
